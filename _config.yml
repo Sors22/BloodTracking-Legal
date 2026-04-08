@@ -1,0 +1,43 @@
+# Jekyll-Konfiguration für die öffentliche Rechts-Seite zur iOS-App BloodLab.
+#
+# Dieses Repo existiert nur, weil der App-Store-Review verlangt, dass
+# Datenschutz, Nutzungs­bedingungen und Support-Kontakt unter einer
+# dauerhaft erreichbaren öffentlichen URL stehen. Der eigentliche
+# Source-Code von BloodLab liegt in einem privaten Repository.
+#
+# Gehostet über GitHub Pages. Theme: Cayman (ein im Pages-Default-
+# Kit enthaltenes, schlichtes Theme).
+# Copyright © 2026 Dinesh Vasikaran. Alle Rechte vorbehalten.
+
+title: "BloodLab – Rechtliches"
+description: >-
+  Datenschutz, Nutzungs­bedingungen, Haftungs­ausschluss und Support
+  für die iOS-App BloodLab. BloodLab ist kein Medizin­produkt.
+author: "Dinesh Vasikaran"
+email: "FinText@web.de"
+
+# Theme aus dem GitHub-Pages-Default-Set.
+theme: jekyll-theme-cayman
+
+# Sprache für <html lang="…">
+lang: de-DE
+
+# baseurl wird unter https://<user>.github.io/BloodTracking-Legal/
+# gebraucht, damit interne Links sauber auflösen.
+baseurl: "/BloodTracking-Legal"
+url: "https://sors22.github.io"
+
+# Markdown-Engine
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  syntax_highlighter: rouge
+
+# Dateien, die Jekyll nicht bauen soll.
+exclude:
+  - README.md
+  - .gitignore
+  - Gemfile
+  - Gemfile.lock
+  - vendor
